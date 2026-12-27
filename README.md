@@ -3,17 +3,6 @@
 Personal portfolio website for **Nadir Ahmad** — Co-Founder, 7Scribes;
 Ex AI/ML Trainee, NETSOL Technologies; Full-Stack Developer; Building TourGB.
 
-Static site, no build step: `index.html` + `style.css` + `script.js`.
-Open `index.html` in a browser, or serve the folder with any static server.
-
-> **v2 redesign (27 Dec 2026):** myfolio-style light theme — cream page,
-> orange signature accent, Bricolage Grotesque + Inter fonts, floating pill nav,
-> giant lowercase hero name, scrolling marquees, expandable experience
-> cards, much less text. This is Nadir Ahmad's **personal** portfolio;
-> 7Scribes is one Experience entry, not the identity of the site.
-> Contact is his own: ahmadnadir5423@gmail.com (not the company email).
-> Photos use the orange backgrounds (`assets/photos/*-orange*.jpg`).
-
 ## What's inside
 
 - **Hero** — name, roles, tagline ("I don't just study tech. I build with it."),
@@ -37,19 +26,6 @@ Open `index.html` in a browser, or serve the folder with any static server.
   buttons link to the PDF (download attribute).
 - **Contact** — his own email ahmadnadir5423@gmail.com, LinkedIn, GitHub,
   TourGB WhatsApp. 7scribes.com appears only on the 7Scribes experience entry.
-
-## Design (v2)
-
-myfolio-style light theme: cream page `#F9F5EA`, bright orange `#E87A2A`
-as the main accent (orange hero band, orange accent pills), deep teal
-`#12424E` / `#1B6B7A` as secondary, near-black navy text. Bricolage Grotesque
-headings + Inter body (Google Fonts, system fallback). Floating pill nav,
-giant lowercase hero name, scrolling marquee strips, expandable experience
-cards, scroll-reveal, generous white space, 20–28px rounded corners.
-Mint `#2EE6A8` is used only on the PocketSeam card. No purple/pink.
-Photos: orange-background versions only (`nadir-photo-suit-orange.jpg`
-in the hero, `nadir-photo-full-orange.jpg` in About,
-`nadir-photo-orange-clean.jpg` in the Resume section).
 
 ## Files
 
