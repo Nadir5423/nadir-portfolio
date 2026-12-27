@@ -21,11 +21,13 @@
   add('.card,.skill-group,.vrow figure,.xp-card,.contact-card,.cert-list li,.edu');
   var foot = document.querySelector('footer'); if (foot) io.observe(foot);
   var img = document.querySelector('.hero-photo img'), name = document.querySelector('.hero h1'), tick = false;
-  addEventListener('scroll', function () {
-    if (tick) return; tick = true;
-    requestAnimationFrame(function () {
-      tick = false; var y = Math.min(scrollY, 900);
-      img.style.translate = '0 ' + y * 0.14 + 'px'; name.style.translate = '0 ' + y * -0.12 + 'px';
-    });
-  }, { passive: true });
+  if (img && name && matchMedia('(min-width: 761px)').matches) {
+    addEventListener('scroll', function () {
+      if (tick) return; tick = true;
+      requestAnimationFrame(function () {
+        tick = false; var y = Math.min(scrollY, 900);
+        img.style.translate = '0 ' + y * 0.14 + 'px'; name.style.translate = '0 ' + y * -0.12 + 'px';
+      });
+    }, { passive: true });
+  }
 })();

@@ -18,4 +18,11 @@ document.addEventListener('DOMContentLoaded', function () {
   }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
   document.querySelectorAll('.reveal, .reveal-group').forEach(function (el) { io.observe(el); });
   document.querySelector('.hero').classList.add('visible');
+  document.querySelectorAll('video').forEach(function (video) {
+    video.addEventListener('play', function () {
+      document.querySelectorAll('video').forEach(function (otherVideo) {
+        if (otherVideo !== video) otherVideo.pause();
+      });
+    });
+  });
 });

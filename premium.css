@@ -123,3 +123,18 @@ main #experience .xp-bullets li{border:0;padding:0;opacity:.95}
 .js main .section .pop.in{opacity:1;transform:none}
 .js footer::after{translate:0 70%;transition:translate 1.4s var(--ease)}.js footer.in::after{translate:0 0}
 .card-thumb img{transition:scale 1.2s var(--ease)}.card:hover .card-thumb img{scale:1.07}
+@media(max-width:760px){
+ .reveal,.reveal-group>*,.js main .section .pop{filter:none;transition-duration:.35s}
+ .reveal{transform:translateY(16px)}
+ .reveal-group>*{transform:translateY(12px)}
+ .reveal-group.visible>*{transition-delay:0s}
+ .js main .section .pop{transform:translateY(16px)}
+ .js main .section .pop:is(.from-l,.from-r){transform:translateY(16px)}
+ .js main .section h2,.js .about-photo,.js .card-thumb{animation:none!important}
+ .hero .hero-band,.hero .hero-band::before,.hero .stats,.hero .hero-links{animation:none!important}
+ .hero .hero-anim{filter:none;animation-duration:.6s!important}
+ .nav-pill,main .section :is(.card,.skill-group,.contact-card,.video-card,.edu){backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+@media(max-width:760px) and (prefers-reduced-motion:reduce){
+ .reveal,.reveal-group>*,.js main .section .pop{opacity:1;transform:none;filter:none;transition:none!important}
+}
