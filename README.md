@@ -3,6 +3,9 @@
 Personal portfolio website for **Nadir Ahmad** — Co-Founder, 7Scribes;
 Ex AI/ML Trainee, NETSOL Technologies; Full-Stack Developer; Building TourGB.
 
+Static site, no build step: `index.html`, `style.css`, `premium.css`,
+`script.js` and `premium.js`.
+
 ## What's inside
 
 - **Hero** — name, roles, tagline ("I don't just study tech. I build with it."),
@@ -33,12 +36,14 @@ Ex AI/ML Trainee, NETSOL Technologies; Full-Stack Developer; Building TourGB.
 nadir-portfolio/
 ├── index.html          # the portfolio (single page)
 ├── style.css           # all styling
+├── premium.css         # premium visual overrides
 ├── script.js           # mobile nav + scroll reveal
+├── premium.js          # premium interactions
 ├── resume.html         # on-page resume view (Download button links to the PDF)
 ├── README.md           # this file
 └── assets/
     ├── Nadir_Ahmad_Resume.pdf   # real resume PDF (2 pages) — the download
-    ├── photos/         # orange-background portraits (hero, About, Resume)
+    ├── photos/         # portraits, including the transparent hero cutout
     │   ├── nadir-photo-suit-orange.jpg
     │   ├── nadir-photo-full-orange.jpg
     │   └── nadir-photo-orange-clean.jpg
