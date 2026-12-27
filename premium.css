@@ -116,7 +116,7 @@ main #experience .xp-bullets li{border:0;padding:0;opacity:.95}
 @keyframes inL{from{opacity:0;left:-140px}to{opacity:1;left:0}}
 @keyframes inR{from{opacity:0;left:140px}to{opacity:1;left:0}}
 @keyframes bob{from{top:0}to{top:-14px}}
-@keyframes up{from{opacity:0;transform:translateY(70px) scale(.94);}to{opacity:1;transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(70px) scale(.94);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
 @keyframes drift{to{translate:40px -30px;scale:1.08}}
 .js main .section .pop{opacity:0;transform:translateY(70px) scale(.94);transition:opacity .9s var(--ease),transform 1s var(--ease)}
 .js main .section .pop.from-l{transform:translateX(-90px)}.js main .section .pop.from-r{transform:translateX(90px)}
@@ -137,24 +137,4 @@ main #experience .xp-bullets li{border:0;padding:0;opacity:.95}
 }
 @media(max-width:760px) and (prefers-reduced-motion:reduce){
  .reveal,.reveal-group>*,.js main .section .pop{opacity:1;transform:none;filter:none;transition:none!important}
-}
-/* Video grid: videos with the same shape always get the same frame */
-.vrow{display:grid;gap:1.1rem;align-items:stretch}
-.vrow.wide{grid-template-columns:repeat(3,minmax(0,1fr))}
-.vrow.tall{grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(0,.5625fr) minmax(0,.5625fr)}
-.vrow figure{width:100%}
-.vrow video{width:100%;height:auto}
-.vrow figcaption strong{min-height:2.8em}
-@media(max-width:900px){
- .vrow.wide{grid-template-columns:minmax(0,1fr)}
- .vrow.tall{grid-template-columns:repeat(2,minmax(0,1fr))}
- .vrow.tall figure:not(.video-vertical),.vrow.tall figure[style*="0.800"]{grid-column:1/-1}
-}
-/* Performance */
-.marquee.paused .marquee-track{animation-play-state:paused}
-@media(max-width:760px){
- .hero .hero-photo img{filter:none}
- .hero .stats,.hero .hero-links{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(255,253,246,.22)}
- .nav-pill{background:rgba(255,253,246,.98)}
- .card:hover,.skill-group:hover,.video-card:hover,.xp-card:hover,.contact-card:hover{transform:none}
 }
