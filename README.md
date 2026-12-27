@@ -28,7 +28,7 @@ Static site, no build step: `index.html`, `style.css`, `premium.css`,
   `assets/Nadir_Ahmad_Resume.pdf` (2 pages). Both "Download resume"
   buttons link to the PDF (download attribute).
 - **Contact** — his own email ahmadnadir5423@gmail.com, LinkedIn, GitHub,
-  TourGB WhatsApp. 7scribes.com appears only on the 7Scribes experience entry.
+  and WhatsApp. 7scribes.com appears only on the 7Scribes experience entry.
 
 ## Files
 
